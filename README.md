@@ -1,4 +1,4 @@
-Topics :
+Covered Topics :
 
 1> Redux Implementation : Store , action , reducer
 2> React component communication with Redux : useSelector, useReducer
